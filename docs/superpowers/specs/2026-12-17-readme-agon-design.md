@@ -44,18 +44,25 @@ de quem vai construir.
   Strava, MyFitnessPal e Garmin. Integração direta com Strava e MFP fica como "parcerias futuras".
 - Backend: host `Seven.Agon.Api` (.NET 10 Minimal API) no monorepo Seven. Este repositório guarda o README,
   a documentação e o app Flutter (seguindo as convenções do `kairos-shared`).
-- Captação em três metas: **MVP** (importar → template, biblioteca, treino ativo, login) → **Lançamento**
-  (goals, gamificação, saúde, anúncios, lojas) → **Agon Pro** (plano pago, criação por IA com base vetorizada, Apple Watch).
+- Captação em quatro metas (a FullCup aceita de 2 a 5, cada uma fechada com commit público e nota de entrega):
+  **1. Template + importação por IA** (PDF/foto/texto → template, com a API e o login) → **2. App MVP** (biblioteca,
+  treino ativo, sincronização) → **3. Lançamento** (goals, gamificação, Apple Health/Health Connect, anúncios, lojas)
+  → **4. Agon Pro** (plano pago, criação por IA com base vetorizada, Apple Watch).
+- Valores em US$, como campos a preencher. Recompensas apenas não financeiras (testador antecipado, nome nos
+  créditos, voto no roadmap), porque a FullCup proíbe preço, desconto ou licença como recompensa.
+- Transparência: registro público do custo de IA por importação (já sai do registro de uso do `Seven.Adapters.LLM`).
 
 ## Estrutura do README
 
+As seções 2 a 6 seguem os títulos que a FullCup usa para preencher a campanha a partir do README.
+
 1. Logo + tagline + aviso de status (em desenvolvimento, campanha na FullCup)
-2. O problema (com os três exemplos reais de ficha, anonimizados)
-3. A solução e como funciona (importar → padronizar → acompanhar), com um exemplo do template único
-4. Funcionalidades
-5. O que o Agon não é
-6. Modelo de negócio
-7. Captação: metas, entregas e uso dos recursos (valores a preencher)
+2. Propósito (o problema, com os três exemplos reais de ficha anonimizados)
+3. O que é (importar → padronizar → acompanhar; funcionalidades; exemplo do template único)
+4. Para quem é
+5. O que a campanha financia (metas com entregas e prova, uso dos recursos, valores em US$ a preencher, recompensas não financeiras, registro público de custo de IA)
+6. Limites honestos (o que o Agon não é; a IA pode errar a leitura de uma ficha e o usuário revisa antes de salvar; dependência de Apple Health/Health Connect; identidade provisória)
+7. Modelo de negócio
 8. Roadmap
 9. — Para desenvolvedores —
 10. Arquitetura (diagrama mermaid: app Flutter → Seven.Agon.Api → Abraham / LLM / MongoDB Atlas; Health Kit/Connect no device)
