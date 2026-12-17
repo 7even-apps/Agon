@@ -112,7 +112,7 @@ A meta total cobre a construção (~5 meses) e os **6 primeiros meses com o app 
 | Lojas | Apple Developer US$ 99/ano + Google Play US$ 25 (uma vez) | US$ 124 |
 | Construção | ~5 meses × (infra ~US$ 30 + IA de testes ~US$ 40) | US$ 350 |
 | Operação | 6 meses × (infra ~US$ 60 + IA ~US$ 90 para ~2 mil usuários ativos) | US$ 900 |
-| Margem | 15% | US$ 211 |
+| Margem | ~15%, arredondada por meta | US$ 211 |
 | **Total** | | **~US$ 1.585** |
 
 Cada meta recebe a sua parte: as lojas entram na Meta 2 (o TestFlight exige a conta Apple), e a operação se divide entre as Metas 3 e 4.
