@@ -138,8 +138,21 @@ O Agon é **gratuito de verdade**: biblioteca, treino ativo, goals, integração
 
 ## Roadmap
 
-| Quando | O quê |
-| --- | --- |
+As durações contam a partir da abertura da campanha, em sequência. As datas no calendário dependem de quando ela abrir e de como as metas forem financiadas. Login, IA e licenciamento já existem no ecossistema Seven, e é por isso que a primeira meta é curta.
+
+| Meta | Etapas de construção | Duração |
+| --- | --- | --- |
+| **1. Template + importação** | Esquema do template e testes com as 3 fichas do [Propósito](#propósito) → `Seven.Agon.Api` + adapter MongoDB → importação de texto → PDF → foto | 3–4 semanas |
+| **2. App MVP** | Projeto Flutter e login → biblioteca → importação com revisão → treino ativo e sessão do dia | 4–6 semanas |
+| **3. Lançamento** | Goals e gamificação → Apple Health / Health Connect → anúncios → testes com apoiadores → revisão das lojas | 6–8 semanas |
+| **4. Agon Pro** | Assinatura nas lojas → criação de treino por IA com base vetorizada → Apple Watch | 4–6 semanas |
+| | **Total** | **~4 a 6 meses** |
+
+A Meta 3 é a mais longa porque depende de terceiros: a revisão da App Store e as permissões de dados de saúde costumam pedir ajustes.
+
+**Depois das metas:** compartilhar treino por link, histórico de carga por exercício, modo personal (enviar programas aos alunos) e parcerias diretas com Strava e MyFitnessPal.
+
+--- | --- |
 | Meta 1 | Template único, importação por IA (PDF, foto, texto), API e login |
 | Meta 2 | App MVP: biblioteca, treino ativo, sincronização |
 | Meta 3 | Goals e gamificação, Apple Health / Health Connect, anúncios, lançamento nas lojas |
