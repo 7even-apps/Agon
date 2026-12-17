@@ -1,6 +1,8 @@
-<p align="center"><strong>seven.</strong></p>
+<p align="center">
+  <img src="assets/brand/agon-logo-claro.png" alt="seven. AGON" width="560">
+</p>
 
-<h1 align="center">AGON</h1>
+<h1 align="center">Agon</h1>
 
 <p align="center">
   <strong>Seu treino, num só lugar.</strong><br>
@@ -286,6 +288,8 @@ O template é o coração do Agon: **toda** ficha, de qualquer origem, vira este
 ```
 .
 ├── README.md                  # este arquivo
+├── assets/
+│   └── brand/                 # logo e ícone do app
 ├── docs/
 │   └── superpowers/
 │       ├── specs/             # desenhos aprovados
@@ -303,5 +307,11 @@ Os desenhos ficam em [`docs/superpowers/specs/`](docs/superpowers/specs/), e cad
 
 ## Marca e licença
 
-- **Marca:** *seven. AGON*, com tipografia condensada em caixa alta. Cores: fundo escuro `#0F0F0F`, creme `#F2EDE4` e laranja `#F26B1D`. O símbolo ainda está em definição.
+<p>
+  <img src="assets/brand/agon-icone.png" alt="Ícone do app Agon" width="120">
+</p>
+
+- **Marca:** *seven. AGON*, com tipografia condensada em caixa alta. Cores: fundo escuro `#0F0F0F`, creme `#F2EDE4` e laranja `#F26B1D`.
+- **Arquivos:** [`assets/brand/agon-logo-claro.png`](assets/brand/agon-logo-claro.png) (logo sobre fundo creme) e [`assets/brand/agon-icone.png`](assets/brand/agon-icone.png) (ícone do app: silhueta escura sobre o laranja).
+- **Símbolo:** ainda em definição. A silhueta atual é a base da identidade e pode mudar.
 - **Código e documentação:** © seven. Todos os direitos reservados, até a decisão sobre abrir o código.
