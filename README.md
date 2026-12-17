@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="assets/brand/agon-identidade-preview.png" alt="seven. AGON — identidade visual (prévia)" width="720">
-</p>
+<p align="center"><strong>seven.</strong></p>
 
-<h1 align="center">Agon</h1>
+<h1 align="center">AGON</h1>
 
 <p align="center">
   <strong>Seu treino, num só lugar.</strong><br>
@@ -14,7 +12,6 @@
 </p>
 
 > **Status:** em desenvolvimento. Este README é a base da campanha do Agon na [FullCup](https://qa.fullcup.ai/).
-> A identidade visual acima é uma **prévia**: a silhueta vem de um vetor da Depositphotos que ainda vai ser licenciado (veja [Marca e licença](#marca-e-licença)).
 
 ---
 
@@ -99,7 +96,7 @@ A campanha financia **construir o Agon e manter a IA rodando** até o app se pag
 1. **Uso de IA:** no desenvolvimento e em cada importação ou criação de treino.
 2. **Infraestrutura:** MongoDB Atlas, hospedagem da API e armazenamento dos arquivos importados.
 3. **Contas de desenvolvedor:** Apple Developer Program e Google Play Console.
-4. **Marca:** licença definitiva do vetor e refinamento da identidade.
+4. **Marca:** símbolo e identidade visual definitivos.
 5. **Lançamento:** página do app, material para as lojas e primeiros testes com usuários.
 
 **Transparência de custo:** cada chamada de IA já é registrada com modelo, tokens e custo pelo adapter de IA do Seven. O Agon vai publicar **o custo médio de IA por importação**, atualizado a cada meta. É a resposta direta a "como um app gratuito paga a IA?".
@@ -117,7 +114,6 @@ A campanha financia **construir o Agon e manter a IA rodando** até o app se pag
 - **Não é rede social, não substitui um personal e não é app de dieta.** Os goals de refeição são marcações simples de "cumpri ou não", sem contagem de macros. Quem quiser macros continua no MyFitnessPal, e o Agon lê o que ele grava na saúde do aparelho.
 - **Strava e MyFitnessPal chegam por tabela.** A API do MyFitnessPal está fechada para novos parceiros, e os termos do Strava proíbem usar os dados deles em IA. Por isso o Agon lê os dados pelo Apple Health e pelo Health Connect, e só os dados que esses apps já gravam lá.
 - **O plano gratuito tem limite mensal de IA.** É ele que mantém o app gratuito. O limite é generoso, e anúncios com recompensa liberam importações extras.
-- **A identidade visual é provisória** até a licença do vetor ser comprada.
 
 ## Modelo de negócio
 
@@ -290,8 +286,6 @@ O template é o coração do Agon: **toda** ficha, de qualquer origem, vira este
 ```
 .
 ├── README.md                  # este arquivo
-├── assets/
-│   └── brand/                 # identidade visual (prévia)
 ├── docs/
 │   └── superpowers/
 │       ├── specs/             # desenhos aprovados
@@ -309,6 +303,5 @@ Os desenhos ficam em [`docs/superpowers/specs/`](docs/superpowers/specs/), e cad
 
 ## Marca e licença
 
-- **Marca:** *seven. AGON*. Fundo escuro `#0F0F0F`, creme `#F2EDE4` e laranja `#F26B1D`. O ícone do app é a silhueta escura sobre o laranja.
-- **Prévia:** a silhueta vem de um vetor da Depositphotos e **será trocada pelo arquivo licenciado** antes de qualquer uso comercial.
+- **Marca:** *seven. AGON*, com tipografia condensada em caixa alta. Cores: fundo escuro `#0F0F0F`, creme `#F2EDE4` e laranja `#F26B1D`. O símbolo ainda está em definição.
 - **Código e documentação:** © seven. Todos os direitos reservados, até a decisão sobre abrir o código.
