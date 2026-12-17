@@ -90,19 +90,54 @@ A campanha financia **construir o Agon e manter a IA rodando** até o app se pag
 
 | Meta | Entrega | Prova | Valor |
 | --- | --- | --- | --- |
-| **1. Template + importação por IA** | Template único de treino, importação de PDF, foto e texto, API `Seven.Agon.Api` e login Google/Apple | Os três tipos de ficha do [Propósito](#propósito) importados corretamente, com testes | US$ — |
-| **2. App MVP** | App Flutter com biblioteca, treino ativo, sessão do dia e sincronização na nuvem | Build de teste (TestFlight e teste interno do Google Play) | US$ — |
-| **3. Lançamento** | Goals diários e gamificação, Apple Health e Health Connect, anúncios, publicação nas lojas | App publicado na App Store e no Google Play | US$ — |
-| **4. Agon Pro** | Plano pago opcional, criação de treino por IA com base vetorizada, Apple Watch | Plano ativo nas lojas e criação por IA em produção | US$ — |
-| | | **Total** | **US$ —** |
+| **1. Template + importação por IA** | Template único de treino, importação de PDF, foto e texto, API `Seven.Agon.Api` e login Google/Apple | Os três tipos de ficha do [Propósito](#propósito) importados corretamente, com testes | US$ 80 |
+| **2. App MVP** | App Flutter com biblioteca, treino ativo, sessão do dia e sincronização na nuvem | Build de teste (TestFlight e teste interno do Google Play) | US$ 245 |
+| **3. Lançamento** | Goals diários e gamificação, Apple Health e Health Connect, anúncios, publicação nas lojas + 3 primeiros meses no ar | App publicado na App Store e no Google Play | US$ 660 |
+| **4. Agon Pro** | Plano pago opcional, criação de treino por IA com base vetorizada, Apple Watch + meses 4 a 6 no ar | Plano ativo nas lojas e criação por IA em produção | US$ 600 |
+| | | **Total** | **US$ 1.585** |
 
 **Para onde vai o dinheiro, em ordem de prioridade:**
 
 1. **Uso de IA:** no desenvolvimento e em cada importação ou criação de treino.
 2. **Infraestrutura:** MongoDB Atlas, hospedagem da API e armazenamento dos arquivos importados.
 3. **Contas de desenvolvedor:** Apple Developer Program e Google Play Console.
-4. **Marca:** símbolo e identidade visual definitivos.
-5. **Lançamento:** página do app, material para as lojas e primeiros testes com usuários.
+4. **Lançamento:** página do app, material para as lojas e primeiros testes com usuários.
+
+### Custo estimado
+
+A meta total cobre a construção (~5 meses) e os **6 primeiros meses com o app no ar**. O valor não inclui as horas de desenvolvimento nem a marca.
+
+| Item | Como foi calculado | Valor |
+| --- | --- | --- |
+| Lojas | Apple Developer US$ 99/ano + Google Play US$ 25 (uma vez) | US$ 124 |
+| Construção | ~5 meses × (infra ~US$ 30 + IA de testes ~US$ 40) | US$ 350 |
+| Operação | 6 meses × (infra ~US$ 60 + IA ~US$ 90 para ~2 mil usuários ativos) | US$ 900 |
+| Margem | 15% | US$ 211 |
+| **Total** | | **~US$ 1.585** |
+
+Cada meta recebe a sua parte: as lojas entram na Meta 2 (o TestFlight exige a conta Apple), e a operação se divide entre as Metas 3 e 4.
+
+**Quanto custa a IA por treino importado.** Uma ficha completa gasta cerca de 8 mil tokens de entrada e 8 mil de saída.
+
+| Modelo | Preço por 1M tokens (entrada / saída) | Por importação |
+| --- | --- | --- |
+| Gemini 3.1 Flash-Lite | US$ 0,25 / 1,50 | ~US$ 0,014 |
+| Gemini 2.5 Flash | US$ 0,30 / 2,50 | ~US$ 0,022 |
+| Claude Sonnet 4.5 (reserva para fichas difíceis) | US$ 3 / 15 | ~US$ 0,14 |
+
+A conta usa **~US$ 0,03 por operação de IA**, já contando novas tentativas e as fichas que vão para o modelo de reserva.
+
+**Como o custo cresce**, supondo 1,5 operação de IA por usuário ativo por mês:
+
+| Usuários ativos/mês | IA | Infra | Total/mês |
+| --- | --- | --- | --- |
+| 500 | ~US$ 23 | ~US$ 20 a 45 | ~US$ 45 a 70 |
+| 2.000 | ~US$ 90 | ~US$ 45 a 60 | ~US$ 135 a 150 |
+| 10.000 | ~US$ 450 | ~US$ 100 a 130 | ~US$ 550 a 580 |
+
+Acima de ~2 mil usuários, quem paga a IA são os anúncios, o limite mensal do plano grátis e o Agon Pro. Um **teto de gasto mensal** no backend corta as chamadas de IA se o mês sair do previsto, então a conta nunca foge do controle.
+
+> Preços consultados em dezembro de 2026 e sujeitos a mudança. A campanha vai publicar o custo real ao fim de cada meta.
 
 **Transparência de custo:** cada chamada de IA já é registrada com modelo, tokens e custo pelo adapter de IA do Seven. O Agon vai publicar **o custo médio de IA por importação**, atualizado a cada meta. É a resposta direta a "como um app gratuito paga a IA?".
 
