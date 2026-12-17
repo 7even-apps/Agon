@@ -362,7 +362,35 @@ Os desenhos ficam em [`docs/superpowers/specs/`](docs/superpowers/specs/), e cad
   <img src="assets/brand/agon-icone.png" alt="Ícone do app Agon" width="120">
 </p>
 
-- **Marca:** *seven. AGON*, com tipografia condensada em caixa alta. Cores: fundo escuro `#0F0F0F`, creme `#F2EDE4` e laranja `#F26B1D`.
+- **Marca:** *seven. AGON*, com tipografia condensada em caixa alta.
 - **Arquivos:** [`assets/brand/agon-logo-escuro.png`](assets/brand/agon-logo-escuro.png) (logo sobre fundo escuro), [`assets/brand/agon-logo-claro.png`](assets/brand/agon-logo-claro.png) (logo sobre fundo creme) e [`assets/brand/agon-icone.png`](assets/brand/agon-icone.png) (ícone do app: silhueta escura sobre o laranja).
+- **Tema:** [`assets/brand/agon-tema.png`](assets/brand/agon-tema.png) (paleta e tipografia, abaixo).
 - **Símbolo:** ainda em definição. A silhueta atual é a base da identidade e pode mudar.
+
+### Paleta e tipografia
+
+<p align="center">
+  <img src="assets/brand/agon-tema.png" alt="Paleta e tipografia do Agon" width="720">
+</p>
+
+| Cor | Hex | Uso |
+| --- | --- | --- |
+| Preto | `#0F0F0F` | Fundo escuro |
+| Superfície | `#1C1C1C` | Cards no escuro |
+| Creme | `#F2EDE4` | Fundo claro |
+| Tinta | `#141414` | Texto |
+| Laranja | `#F26B1D` | Cor primária, botões |
+| Laranja escuro | `#B4480B` | Destaque no modo claro |
+| Cinza | `#8A8580` | Texto secundário |
+| Verde | `#3FB56B` | Recorde, meta batida |
+
+| Fonte | Uso |
+| --- | --- |
+| [**Oswald**](https://fonts.google.com/specimen/Oswald) | Títulos e números: cargas, séries e tempos aparecem grandes, para ler de longe no meio do treino |
+| [**Inter**](https://fonts.google.com/specimen/Inter) | Texto e interface |
+
+As duas fontes são gratuitas no Google Fonts, sob a SIL Open Font License.
+
+### Licença
+
 - **Código e documentação:** © seven. Todos os direitos reservados, até a decisão sobre abrir o código.
