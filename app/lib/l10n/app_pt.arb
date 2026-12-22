@@ -1,0 +1,16 @@
+{
+  "@@locale": "pt",
+  "appTitle": "Agon",
+  "appTagline": "Seu treino, num só lugar.",
+  "loginIntro": "Importe qualquer ficha de musculação, em PDF, foto ou texto, e siga o treino no celular.",
+  "loginWithGoogle": "Entrar com Google",
+  "loginWithApple": "Entrar com Apple",
+  "loginErrorGeneric": "Não foi possível entrar agora. Tente de novo.",
+  "loginGoogleNotConfigured": "O login com Google ainda não foi configurado neste build.",
+  "loginTerms": "Ao entrar, você concorda com os termos de uso e a política de privacidade do Agon.",
+  "homeTitle": "Meus treinos",
+  "homeEmptyTitle": "Nenhum treino por aqui ainda",
+  "homeEmptyBody": "Em breve você vai importar a sua ficha, e o Agon vai deixá-la pronta para seguir entre uma série e outra.",
+  "homeMenu": "Menu",
+  "signOut": "Sair"
+}

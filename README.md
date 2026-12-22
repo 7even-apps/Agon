@@ -212,7 +212,8 @@ flowchart LR
 
   App -- "lê atividade e calorias" --> Health
   App --> Ads
-  App -- "login Google / Apple" --> Abraham["Abraham API<br/>identidade e licenças"]
+  App -- "login Google / Apple" --> Emet["Emet<br/>login do Seven"]
+  App -- "perfil e licença" --> Abraham["Abraham API<br/>identidade e licenças"]
   App -- "HTTPS + JWT" --> AgonApi["Seven.Agon.Api<br/>.NET 10 Minimal API"]
 
   AgonApi -- "valida sessão e plano" --> Abraham
@@ -225,7 +226,8 @@ flowchart LR
 | --- | --- | --- |
 | **App Flutter** | Interface, sessão do dia, goals, leitura da saúde do aparelho, anúncios | Este repositório, seguindo as convenções dos apps Flutter do Seven (`kairos-shared`) |
 | **Seven.Agon.Api** | Endpoints do Agon: importação, biblioteca, treino ativo, goals | Novo host no monorepo Seven |
-| **Abraham** | Login Google/Apple (validação JWKS), contas, licenças (Agon Pro) | Existente no Seven |
+| **Emet** | Login Google/Apple (validação do token do provedor), refresh e sessões | Existente no Seven |
+| **Abraham** | Contas, licenças (Agon Pro) e telemetria de erros do app | Existente no Seven |
 | **Seven.Adapters.LLM** | Chamadas de IA em 5 provedores, roteamento por propósito, teto de gasto e registro de custo | Existente no Seven |
 | **Seven.Adapters.MongoDB** | Persistência do domínio Agon e busca vetorial | Novo adapter no Seven |
 | **MongoDB Atlas** | Banco de documentos e Vector Search (base de exercícios e conhecimento de treino) | Serviço gerenciado |
@@ -327,7 +329,7 @@ O template é o coração do Agon: **toda** ficha, de qualquer origem, vira este
 | Camada | Tecnologia |
 | --- | --- |
 | App | Flutter (iOS e Android) |
-| Login | Google Sign-In e Sign in with Apple, validados no Abraham |
+| Login | Google Sign-In e Sign in with Apple, validados no Emet (login do Seven) |
 | API | .NET 10 Minimal API (`Seven.Agon.Api`), arquitetura hexagonal do Seven (`Domain` ← `Application` ← `Adapters` ← `Api`) |
 | Banco | MongoDB Atlas + Atlas Vector Search |
 | IA | `Seven.Adapters.LLM` (Anthropic, Gemini, Vertex AI, OpenAI, Azure OpenAI), com teto de gasto |
@@ -345,7 +347,7 @@ O template é o coração do Agon: **toda** ficha, de qualquer origem, vira este
 │   └── superpowers/
 │       ├── specs/             # desenhos aprovados
 │       └── plans/             # planos de implementação
-└── app/                       # app Flutter (a partir da Meta 2)
+└── app/                       # app Flutter: base e login prontos (ver app/README.md)
 ```
 
 O backend (`Seven.Agon.Api` e `Seven.Adapters.MongoDB`) vive no monorepo **seven**, junto com o Abraham e o adapter de IA que ele reaproveita.
