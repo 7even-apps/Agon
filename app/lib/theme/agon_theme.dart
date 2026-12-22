@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Cores da marca, como estão no README da raiz.
 abstract final class AgonColors {
   static const black = Color(0xFF0F0F0F);
   static const blackSurface = Color(0xFF1C1C1C);
@@ -38,16 +37,12 @@ class AgonPalette extends ThemeExtension<AgonPalette> {
   final Color foreground;
   final Color mutedForeground;
 
-  /// Laranja dos botões. O texto sobre ele é escuro: branco sobre o laranja
-  /// não passa no contraste.
   final Color primary;
   final Color onPrimary;
 
-  /// Destaque em texto e ícones: laranja escuro no claro, laranja no escuro.
   final Color accent;
   final Color border;
 
-  /// Recorde e meta batida.
   final Color success;
   final Color error;
 
@@ -132,7 +127,6 @@ abstract final class AgonTheme {
 
   static ThemeData dark() => _build(AgonPalette.dark, Brightness.dark);
 
-  /// Oswald, para títulos e números (cargas, séries, tempos).
   static TextStyle display(double size, {double weight = 600}) => TextStyle(
     fontFamily: AgonFonts.display,
     fontSize: size,

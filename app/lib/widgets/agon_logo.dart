@@ -3,11 +3,9 @@ import 'package:flutter/material.dart';
 
 const agonFigureAsset = 'assets/images/agon_figure.png';
 
-/// A silhueta da marca, tingida pela cor pedida (o PNG é só a máscara).
 class AgonFigure extends StatelessWidget {
   const AgonFigure({super.key, this.size = 72, this.color});
 
-  /// Altura da figura.
   final double size;
   final Color? color;
 
@@ -23,7 +21,6 @@ class AgonFigure extends StatelessWidget {
   }
 }
 
-/// "seven." pequeno em laranja sobre "AGON" em Oswald, como no logo.
 class AgonWordmark extends StatelessWidget {
   const AgonWordmark({super.key, this.size = 56});
 
